@@ -40,8 +40,7 @@ I like turning concepts into working things, whether that's a web platform, a ma
 
 | Project | What it is | Status |
 |---|---|---|
-| **Apartment Maintenance Management System** | Web app with resident, admin and staff roles (team of 3) | In progress |
-| **StartOS** | Residential building operations and management platform | Concept |
+| **NEXORA** | Residential building operations and management platform | In progress |
 | **Automated Railway Crossing Gate** | Arduino, ultrasonic sensor, servo and buzzer | Simulated in Tinkercad |
 | **Smart Home Security System** | Embedded security prototype | Simulated in Tinkercad |
 | **The Last Dose** | Story-driven single-player game | Planning |
