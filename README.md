@@ -71,6 +71,10 @@ I like turning concepts into working things, whether that's a web platform, a ma
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=MindMaverick&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=D6B45B&icon_color=C9A227&text_color=EAE3D2&rank_icon=github" alt="GitHub statistics"/>
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MindMaverick&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=D6B45B&text_color=EAE3D2" alt="Most-used languages"/>
 
+<br/><br/>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=MindMaverick&hide_border=true&background=0D0D0D&ring=D6B45B&fire=C9A227&currStreakLabel=D6B45B&sideLabels=EAE3D2&currStreakNum=F8F1DF&sideNums=F8F1DF&dates=9B927E" alt="GitHub contribution streak"/>
+
 </div>
 
 ---
@@ -82,6 +86,12 @@ Cars and motorsport · Football tactics · Gaming · The future of AI
 ---
 
 <div align="center">
+
+<a href="https://github.com/MindMaverick">
+  <img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-171717?style=for-the-badge&logo=github&logoColor=D6B45B" alt="Connect on GitHub"/>
+</a>
+
+<br/><br/>
 
 ### *“Think beyond the obvious. Build beyond the ordinary.”*
 
