@@ -19,7 +19,7 @@
 
 ## 01 — The Person Behind the Code
 
-Hey, I'm **Md. Shakil** (also **MindMaverick**), a Computer Science and Engineering student at **Southeast University, Bangladesh**, Batch 65.
+Hey, I'm **Md. Shakil** (also **MindMaverick**), a Computer Science and Engineering student at **Southeast University, Bangladesh**.
 
 I like turning concepts into working things, whether that's a web platform, a machine learning experiment, an Arduino circuit or a game.
 
